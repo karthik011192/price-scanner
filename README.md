@@ -2,7 +2,7 @@
 
 Point your phone at a price tag abroad and see it in your own currency, instantly.
 
-**Open it:** https://karthik011192.github.io/REPO/ — then *Add to Home Screen* to use it like an app.
+**Open it:** https://karthik011192.github.io/price-scanner/ — then *Add to Home Screen* to use it like an app.
 
 - Reads prices on your phone (Tesseract OCR, bundled). No camera images leave the device.
 - Works offline once it's opened.
